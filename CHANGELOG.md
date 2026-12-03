@@ -2,6 +2,18 @@
 
 All notable changes to this repository are recorded here. Dates are ISO 8601.
 
+## Archived - 2026-12-03
+
+The repository is archived and no longer maintained. Version 1.0.1 is the
+final release. No analysis code changed.
+
+### Changed
+
+- `README.md`: added an archive notice, a note on unpinned package versions,
+  and email-only contact; removed matplotlib from the listed plotting
+  libraries, since every script plots with Bokeh.
+- `environment.yaml`: removed `matplotlib`, which no script imports.
+
 ## [1.0.1] - 2026-11-10
 
 Corrections to categorical mappings in seven scripts. Outputs from the code

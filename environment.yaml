@@ -6,7 +6,6 @@ dependencies:
   - pandas
   - numpy
   - bokeh
-  - matplotlib
   - openpyxl
   - scipy
   - jupyterlab

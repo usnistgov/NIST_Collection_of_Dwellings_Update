@@ -1,5 +1,7 @@
 # A Collection of Dwellings to Represent the U.S. Housing Stock (2024 Update)
 
+> **Archived repository.** This repository was archived on 2026-12-03 and is read-only. Version 1.0.1 (2026-11-10) is the final release. The code is no longer maintained, and issues and pull requests are closed. The permanent record of this software is NIST data publication [10.18434/mds2-3488](https://doi.org/10.18434/mds2-3488). Questions about the scripts or NIST TN 2329 can go to nathan.lima@nist.gov.
+
 Python scripts for processing American Housing Survey (AHS) and Residential Energy Consumption Survey (RECS) data to characterize the U.S. residential dwelling stock.
 
 ## Overview
@@ -11,7 +13,7 @@ Key capabilities:
 - Weighted characteristic distributions from RECS 2020 and AHS 2021 survey data
 - Cross-survey comparison (AHS vs. RECS)
 - Square-footage-weighted averages
-- Dwelling type and characteristic visualizations (Bokeh, matplotlib)
+- Dwelling type and characteristic visualizations (Bokeh)
 - Manufactured housing and air leakage analysis
 - Historical data processing (RECS 1997)
 
@@ -90,6 +92,10 @@ Edit `data_config.json` and set the paths for your machine:
 ```
 
 `data_config.json` is listed in `.gitignore` and should not be committed. Use `data_config.template.json` as a reference when setting up on a new machine.
+
+### Package Versions
+
+`environment.yaml` pins only Python 3.13. Every other package installs at its latest conda-forge release, and this repository will not be updated to follow API changes in pandas or Bokeh. If a script fails on a newer release, install the package versions that were current on 2026-11-10, the date of version 1.0.1.
 
 ## Data Sources
 
@@ -186,4 +192,4 @@ This software was developed by employees of the National Institute of Standards 
 
 ---
 
-For questions or issues, please open an issue on the GitHub repository or contact the project authors.
+This repository is archived and does not accept issues or pull requests. Send questions to nathan.lima@nist.gov.
